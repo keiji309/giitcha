@@ -1,0 +1,13 @@
+{
+  "name": "gitcha",
+  "version": "1.0.0",
+  "description": "Gitcha - Advanced GitHub Profile Visualizer",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'No build step needed'",
+    "start": "vercel dev"
+  },
+  "dependencies": {
+    "node-cache": "^5.1.2"
+  }
+}
